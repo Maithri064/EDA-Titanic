@@ -18,8 +18,6 @@ Shape, info, basic statistics
 
 3.Data Cleaning
 
-Handle missing values (Age, Embarked)
-
 Drop columns with too many nulls (Cabin)
 
 4.Univariate Analysis
@@ -38,11 +36,6 @@ Survival rate by passenger class
 
 Age vs Fare with survival status
 
-6.Correlation Analysis
-
-Heatmap to check relationships between numeric features
-
-Observations & Insights
 
 ## Outcome
 Gained skills in:

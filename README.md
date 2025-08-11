@@ -1,15 +1,15 @@
-## Exploratory Data Analysis (EDA) on Titanic Dataset
+# Exploratory Data Analysis (EDA) on Titanic Dataset
 
-# Objective
+## Objective
 
 Perform Exploratory Data Analysis (EDA) to identify patterns, trends, and relationships in the Titanic dataset, and present insights using visual and statistical methods.
 
-# Tools Used
+## Tools Used
 
 Python Libraries: Pandas, Matplotlib, Seaborn
 Environment: Jupyter Notebook
 
-# Process
+## Process
 1.Load Dataset (train.csv)
 
 2.Data Overview
@@ -44,7 +44,7 @@ Heatmap to check relationships between numeric features
 
 Observations & Insights
 
-# Outcome
+## Outcome
 Gained skills in:
 
 ..Data cleaning and preprocessing
